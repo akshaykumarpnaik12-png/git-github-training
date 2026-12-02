@@ -19,3 +19,11 @@ from beginner to advanced level.
 - Create and manage branches
 - Learn GitHub collaboration
 - Build CI/CD pipelines
+
+## Branching Practice
+
+This change is created on the feature/update-readme branch.
+
+- Created a feature branch
+- Switched from main to feature/update-readme
+- Practising changes before merging into main
