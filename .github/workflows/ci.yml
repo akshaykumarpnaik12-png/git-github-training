@@ -1,0 +1,27 @@
+name: Simple CI Pipeline
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  basic-check:
+    name: Repository Validation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v7
+
+      - name: Verify README file
+        run: |
+          test -f README.md
+          echo "README file found successfully"
+
+      - name: Display success message
+        run: echo "CI pipeline executed successfully"
